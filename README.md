@@ -312,13 +312,5 @@ purposes only. It is not clinically validated and must
 not be used as a substitute for professional medical
 diagnosis or treatment.
 
-## Author
-
-**Albert Zaqaryan**
-
-- [GitHub](https://github.com/AlbertZaqaryan)
-
----
-
 If you find this project useful, consider giving the
 repository a star.
